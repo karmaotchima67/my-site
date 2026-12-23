@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Sign Up — Path of Strength</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+</head>
+<body>
+    <header>
+        <a href="index.html"><img src="logo.png" alt="Path Of Strength" class="logo"></a>
+        <nav>
+            <a href="index.html">Main</a>
+            <a href="contacts.html">Contacts</a>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Enrollment in training</h1>
+        <p>Choose a direction and leave your details - we will contact you to confirm the time.</p>
+
+        <form action="#" method="post">
+            <label>Name: <input type="text" name="name"></label><br><br>
+            
+            <label>Number: <input type="tel" name="phone"></label><br><br>
+            
+            <label>Email: <input type="email" name="email"></label><br><br>
+            
+            <label>Direction:
+                <select name="direction" required>
+                    <option value="">Choose a direction</option>
+                    <option value="aikido">Aikido</option>
+                    <option value="boxing">Boxing</option>
+                    <option value="wingchun">Wing Chun</option>
+                </select>
+            </label><br><br>
+            
+            <label>level of training:
+                <select name="level">
+                    <option value="beginner">beginner</option>
+                    <option value="intermediate">average level</option>
+                    <option value="advanced">advanced</option>
+                </select>
+            </label><br><br>
+            
+            <label>Message:<br>
+                <textarea name="message"></textarea>
+            </label><br><br>
+            
+            <button class="send" type="submit">To send</button>
+        </form>
+    </main>
+
+    <footer>
+        &copy; Path of Strength. All rights reserved.
+    </footer>
+</body>
+</html>

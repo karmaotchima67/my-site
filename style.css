@@ -1,0 +1,366 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --purple: #6b3fd4;
+    --purple-dark: #5432b8;
+    --ink: #2b2142;
+    --muted: #6b6280;
+    --bg: #f7f4ff;
+    --card: #ffffff;
+    --soft: #efe9fb;
+    --line: #e6e0f2;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Segoe UI", Roboto, Arial, Helvetica, sans-serif;
+    line-height: 1.65;
+    color: var(--ink);
+    background-color: var(--bg);
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* ===== Header ===== */
+header {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    padding: 14px 6vw;
+    background-color: var(--purple);
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    box-shadow: 0 6px 20px rgba(40, 20, 90, 0.28);
+}
+
+.logo {
+    width: 52px;
+    height: 52px;
+    border-radius: 14px;
+    cursor: pointer;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.logo:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.30);
+}
+
+header nav {
+    display: flex;
+    flex: 1;
+    justify-content: center;
+    align-items: center;
+    gap: 26px;
+    flex-wrap: wrap;
+}
+
+header nav a {
+    text-decoration: none;
+    color: #fff;
+    font-size: 1.08rem;
+    font-weight: 700;
+    padding: 8px 16px;
+    border-radius: 999px;
+    transition: background-color 0.18s ease, color 0.18s ease;
+}
+
+header nav a:hover {
+    color: rgb(240, 9, 9);
+    transform: scale(1.2);
+    transition: transform 0.3s ease;
+}
+
+/* ===== Typography ===== */
+h1 {
+    text-align: center;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(1.7rem, 4vw, 2.6rem);
+    line-height: 1.25;
+    color: var(--purple-dark);
+    margin-bottom: 14px;
+}
+
+h3 {
+    font-size: clamp(1.2rem, 3vw, 1.6rem);
+    margin-bottom: 14px;
+    color: #6b3fd4;
+    text-align: center;
+    letter-spacing: 0.03em;
+}
+
+p {
+    color: var(--muted);
+    max-width: 60ch;
+    margin: 0 auto;
+}
+
+/* ===== Sections ===== */
+section {
+    max-width: 1080px;
+    margin: 46px auto;
+    padding: 0 24px;
+    width: 100%;
+}
+
+section img {
+    width: 100%;
+    max-width: 640px;
+    display: block;
+    margin: 0 auto 18px;
+    border-radius: 24px;
+}
+
+/* ===== Buttons ===== */
+.btn {
+    margin: 8px auto;
+    text-align: center;
+    margin-top: 40px;
+}
+
+.btn a {
+    display: inline-block;
+    text-decoration: none;
+    color: #fff;
+    background-color: var(--purple);
+    font-weight: 700;
+    font-size: 1.05rem;
+    padding: 12px 26px;
+    border-radius: 999px;
+    transition: background-color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+.btn a:hover {
+    background-color: var(--purple-dark);
+    box-shadow: 0 8px 22px rgba(107, 63, 212, 0.38);
+    transform: translateY(-2px);
+}
+
+/* ===== Catalog ===== */
+#catalog {
+    text-align: center;
+    background-color: var(--soft);
+    border-radius: 24px;
+    padding: 34px 24px;
+    margin-top: 60px;
+}
+
+#catalog p {
+    color: var(--muted);
+}
+
+/* ===== Direction cards ===== */
+#aikido,
+#boxing,
+#wingchun {
+    background-color: var(--card);
+    border-radius: 24px;
+    padding: 26px 24px 30px;
+    box-shadow: 0 4px 16px rgba(60, 30, 120, 0.10);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+    margin-top: 40px;
+}
+
+#aikido:hover,
+#boxing:hover,
+#wingchun:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 14px 34px rgba(60, 30, 120, 0.18);
+}
+
+#aikido img,
+#boxing img,
+#wingchun img {
+    max-width: 480px;
+    border-radius: 18px;
+}
+
+/* ===== Teachers — как в первом присланном варианте, по центру ===== */
+#teachers {
+    text-align: center;
+    background-color: #efe9fb;
+    border-radius: 24px;
+    padding: 36px 24px;
+}
+
+#teachers {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 14px;
+}
+
+#teachers .t-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+}
+
+#teachers .t-card span {
+    font-weight: 700;
+    font-size: 1.20rem;
+    color: #6b3fd4;
+    letter-spacing: 0.04em;
+    margin-bottom: 20px;
+}
+
+#teachers img {
+    width: 370px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 16px;
+    box-shadow: 0 3px 10px rgba(60, 30, 120, 0.18);
+}
+
+#teachers img:hover {
+    transform: scale(1.1);
+    transition: transform 0.5s ease;
+    box-shadow: 0 10px 20px rgba(40, 20, 90, 0.28);
+}
+
+/* ===== Forms ===== */
+main {
+    max-width: 640px;
+    margin: 40px auto;
+    padding: 0 20px;
+    width: 100%;
+}
+
+main form {
+    background: var(--card);
+    border-radius: 24px;
+    padding: 32px 28px;
+    box-shadow: 0 6px 22px rgba(60, 30, 120, 0.10);
+    margin-top: 22px;
+}
+
+main label {
+    display: block;
+    font-weight: 700;
+    margin-bottom: 14px;
+    color: var(--ink);
+}
+
+main input,
+main select,
+main textarea {
+    width: 100%;
+    font: inherit;
+    padding: 12px 14px;
+    border: 2px solid var(--line);
+    border-radius: 14px;
+    background: #fff;
+    color: var(--ink);
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    margin-top: 6px;
+}
+
+main input:focus,
+main select:focus,
+main textarea:focus {
+    outline: none;
+    border-color: var(--purple);
+    box-shadow: 0 0 0 4px rgba(107, 63, 212, 0.16);
+}
+
+main textarea {
+    resize: vertical;
+    min-height: 96px;
+}
+
+main button[type="submit"] {
+    width: 100%;
+    margin-top: 8px;
+}
+
+/* ===== Contacts ===== */
+main .contact-block {
+    background: var(--card);
+    border-radius: 20px;
+    padding: 22px 24px;
+    box-shadow: 0 4px 14px rgba(60, 30, 120, 0.08);
+    margin-top: 16px;
+}
+
+main .contact-block a {
+    color: var(--purple-dark);
+    font-weight: 600;
+    text-decoration: none;
+}
+
+main .contact-block a:hover {
+    text-decoration: underline;
+}
+
+/* ===== Footer ===== */
+footer {
+    margin-top: auto;
+    text-align: center;
+    font-size: 0.88rem;
+    color: var(--muted);
+    padding: 22px 20px;
+    border-top: 1px solid var(--line);
+    background: var(--card);
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 640px) {
+    header {
+        gap: 16px;
+        padding: 12px 4vw;
+    }
+
+    header nav {
+        gap: 8px;
+    }
+
+    header nav a {
+        font-size: 0.92rem;
+        padding: 7px 12px;
+    }
+
+    section {
+        margin: 28px auto;
+        padding: 0 16px;
+    }
+
+    main {
+        margin: 24px auto;
+        padding: 0 14px;
+    }
+
+    main form {
+        padding: 24px 18px;
+    }
+}
+.send{
+    display: block;
+    margin: 24px auto 0;
+    width: 100%; 
+    max-width: 200px; 
+    font: inherit; 
+    font-weight: 700; 
+    text-transform: uppercase; 
+    color: #fff; 
+    background: linear-gradient(135deg, #6b3fd4, #8b5de8); 
+    border: none; 
+    padding: 13px 28px; 
+    border-radius: 999px; 
+    cursor: pointer; 
+    box-shadow: 0 6px 18px rgba(107, 63, 212, 0.32); 
+    transition: transform 0.2s ease, box-shadow 0.25s ease, filter 0.2s ease;
+}
+.send:hover{
+    transform: translateY(-2px); 
+    box-shadow: 0 10px 24px rgba(107, 63, 212, 0.42);
+}
